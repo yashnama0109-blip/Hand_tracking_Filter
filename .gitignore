@@ -1,0 +1,31 @@
+# Build directories
+build/
+bin/
+lib/
+out/
+.vs/
+CMakeSettings.json
+
+# C++ build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.pdb
+
+# Python caches and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+
+# Downloaded ML Model assets (downloaded automatically at runtime)
+*.task
+*.tflite
+
+# Webcam snapshots
+snapshot_*.png
